@@ -26,7 +26,7 @@ lung fibrosis — including the roles of **Angiopoietin-like 4 (ANGPTL4)** and
 
 I am especially interested in *why fibrosis behaves as a shared program across
 organs*, and in building a research perspective that connects mechanism, prognosis,
-and the patient's experience. You can read more on my [research vision](/research/).
+and the patient's experience.
 
 ## Research interests
 
@@ -47,6 +47,16 @@ DOI: <a href="https://doi.org/10.53347/rID-26493">10.53347/rID-26493</a>. Licens
 </figcaption>
 </figure>
 </div>
+
+## Research vision — toward a cross-organ understanding of fibrosis
+
+Fibrosis is not confined to the lung. The same fundamental biological program—fibroblast activation, tissue stiffening, and progressive loss of organ function—recurs across many organs. My long-term research vision is to understand fibrosis as a shared biological process across organ systems, connecting mechanisms discovered in the lung to fibrotic diseases throughout the body.
+
+Looking further ahead, I aspire to establish a first-of-its-kind interdisciplinary institute dedicated to cross-organ fibrosis research in Japan, bringing together researchers from diverse fields to accelerate discoveries that transcend individual organs and diseases.
+
+Beyond scientific discovery, I hope to contribute to a world where people everywhere can pursue ambitious goals with confidence and optimism. I believe that advancing medicine and fostering an environment in which individuals are empowered to challenge themselves are inseparable parts of building a healthier and more hopeful future.
+
+*This section is evolving — more on this research vision will be added here over time.*
 
 ## Find my work
 
