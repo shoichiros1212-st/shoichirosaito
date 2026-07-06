@@ -24,12 +24,3 @@ on the signals that push these cells toward a pathological, fibrosis-driving sta
   **Clinical Frailty Scale** on acute exacerbation.
 - **Development of a novel in vitro diagnostic for idiopathic pulmonary fibrosis**
   (Early-Career Researcher Grant, Japan Research Foundation for Clinical Pharmacology).
-
-## Vision — toward a cross-organ understanding of fibrosis
-
-Fibrosis is not confined to the lung. The same fundamental program — fibroblast
-activation, tissue stiffening, and loss of function — recurs across many organs.
-My longer-term aim is to study **fibrosis as a cross-organ phenomenon**, connecting
-mechanisms learned in the lung to fibrotic disease elsewhere in the body.
-
-*This section is evolving — more on this research vision will be added here over time.*
