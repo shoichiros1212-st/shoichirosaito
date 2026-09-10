@@ -56,6 +56,8 @@ Looking further ahead, I aspire to establish a first-of-its-kind interdisciplina
 
 Beyond scientific discovery, I hope to contribute to a world where people everywhere can pursue ambitious goals with confidence and optimism. I believe that advancing medicine and fostering an environment in which individuals are empowered to challenge themselves are inseparable parts of building a healthier and more hopeful future.
 
+{% include ct-vision.html %}
+
 *This section is evolving — more on this research vision will be added here over time.*
 
 ## Find my work
